@@ -1,16 +1,12 @@
-// import React from 'react'
-
 import { useSelector } from "react-redux";
+
+import Ex1 from "./components/Ex1/Ex1";
+import Ex2 from "./components/Ex2/Ex2";
+import Ex3 from "./components/Ex3/Ex3";
+import Ex4 from "./components/Ex4/Ex4";
+import Ex5 from "./components/Ex5/Ex5";
+import Ex6 from "./components/Ex6/Ex6";
 import Index from "./page/Index";
-
-// import Bai6 from "./components/EX6/Bai6";
-
-// import Bai5 from "./components/EX5/Bai5";
-
-// import Bai2 from "./components/EX2/Bai2";
-// import Bai3 from "./components/EX3/Bai3";
-// import Bai4 from "./components/EX4/Bai4";
-// import Bai1 from "./components/EX1/Bai1";
 
 export default function App() {
   const login = useSelector((state: any) => state.login);
@@ -18,15 +14,13 @@ export default function App() {
 
   return (
     <div>
-      {
-        /* <Bai1></Bai1> */
-        // <Bai2></Bai2>
-        // <Bai3></Bai3>
-        // <Bai4></Bai4>
-        // <Bai5></Bai5>
-        // <Bai6></Bai6>
-        <Index></Index>
-      }
+      {/* <Ex1 /> */}
+      {/* <Ex2 /> */}
+      {/* <Ex3 /> */}
+      {/* <Ex4 /> */}
+      {/* <Ex5 /> */}
+      {/* <Ex6 /> */}
+      {<Index />}
     </div>
   );
 }

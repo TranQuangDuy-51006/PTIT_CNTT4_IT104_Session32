@@ -1,8 +1,6 @@
-// import React from 'react'
-
 import { useDispatch, useSelector } from "react-redux";
 
-export default function Bai5() {
+export default function Ex5() {
   const check = useSelector((data: any) => data.change.text);
   const dispatch = useDispatch();
   const handleChange = () => {

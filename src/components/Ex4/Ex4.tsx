@@ -1,8 +1,6 @@
-// import React from 'react'
-
 import { useDispatch, useSelector } from "react-redux";
 
-export default function Bai4() {
+export default function Ex4() {
   const number: number[] = useSelector((data: any) => data.numberRandom);
   const dispatch = useDispatch();
   const handleRandom = () => {

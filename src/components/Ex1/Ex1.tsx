@@ -1,8 +1,6 @@
-// import React from 'react'
-
 import { useSelector } from "react-redux";
 
-export default function Bai1() {
+export default function Ex1() {
   const user = useSelector((data: any) => {
     return data.users.users[0];
   });
